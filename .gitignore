@@ -5,6 +5,7 @@
 
 # Kotlin 2.0
 .kotlin/
+/.idea
 
 ### OS Files ###
 # macOS
